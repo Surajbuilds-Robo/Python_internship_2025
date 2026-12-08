@@ -1,0 +1,5 @@
+name: suraj singh
+email: suraj.singh@gmail.com
+phone:4578181364
+skills: python,sql,c++
+education:b.tech in cse
